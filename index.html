@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#1f1f24">
+    <meta name="description" content="Quản lý quiz và theo dõi tiến độ học tập cá nhân trên máy của bạn.">
+    <title>Quiz Hub — Quản lý học tập</title>
+    <script src="/ui/initial-theme.js"></script>
+    <link rel="icon" type="image/svg+xml" href="/styles/favicon.svg">
+    <link rel="preload" href="/vendor/geist-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles/base.css">
+    <link rel="stylesheet" href="/styles/dashboard.css">
+    <link rel="stylesheet" href="/styles/workflow.css">
+  </head>
+  <body>
+    <div id="app">
+      <main class="boot-screen" aria-live="polite">
+        <span class="boot-mark" aria-hidden="true">Q</span>
+        <p>Đang mở Quiz Hub…</p>
+      </main>
+    </div>
+    <noscript>Hãy bật JavaScript để sử dụng Quiz Hub.</noscript>
+    <script src="/vendor/chart.umd.js" defer></script>
+    <script src="/vendor/katex.min.js" defer></script>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
