@@ -244,7 +244,7 @@ export function showImporter(ctx) {
     drop, field('Dán nội dung JSON', json),
     h('div', { class:'form-actions import-tools' },
       button('Kiểm tra dữ liệu', () => ctx.task(preview)),
-      h('a', { href:'/samples/quiz-example.json', download:'quiz-mau.json', class:'text-link' }, 'Tải JSON mẫu kiểm thử')),
+      h('a', { href:'./samples/quiz-example.json', download:'quiz-mau.json', class:'text-link' }, 'Tải JSON mẫu kiểm thử')),
     report, h('div', { class:'form-actions' }, button('Đóng', ctx.closeDialog, 'ghost'), apply)), { wide:true });
 }
 

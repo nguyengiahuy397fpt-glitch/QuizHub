@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "quiz_id": "quizhub-sample-arithmetic",
+  "quiz_version": 1,
+  "title": "Quiz mẫu kiểm thử – Số học",
+  "description": "Mẫu JSON minh họa bốn dạng câu hỏi. Bạn có thể thay nội dung trước khi nhập.",
+  "academic_year": "2026-2027",
+  "semester_id": "2026-2027-hk2",
+  "subject_code": "DEMO",
+  "subject_name": "Môn minh họa — Dữ liệu kiểm thử",
+  "chapter": "Số học",
+  "topics": [
+    "Phép tính",
+    "Số chẵn"
+  ],
+  "difficulty": "easy",
+  "created_at": "2026-12-19T00:00:00Z",
+  "source_references": [],
+  "questions": [
+    {
+      "question_id": "q1",
+      "type": "single_choice",
+      "topic": "Phép tính",
+      "difficulty": "easy",
+      "question": "Tổng của 7 và 5 bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correct_answers": [
+        "C"
+      ],
+      "explanation": "Ta có $7 + 5 = 12$.",
+      "points": 1,
+      "source_reference": "",
+      "tags": []
+    },
+    {
+      "question_id": "q2",
+      "type": "multiple_choice",
+      "topic": "Số chẵn",
+      "difficulty": "easy",
+      "question": "Chọn tất cả các số chẵn.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correct_answers": [
+        "A",
+        "C"
+      ],
+      "explanation": "Cả 4 và 10 đều chia hết cho 2.",
+      "points": 1,
+      "source_reference": "",
+      "tags": []
+    },
+    {
+      "question_id": "q3",
+      "type": "true_false",
+      "topic": "Số chẵn",
+      "difficulty": "easy",
+      "question": "Tổng của hai số chẵn luôn là số chẵn.",
+      "options": [
+        {
+          "id": "T",
+          "text": "Đúng"
+        },
+        {
+          "id": "F",
+          "text": "Sai"
+        }
+      ],
+      "correct_answers": [
+        "T"
+      ],
+      "explanation": "Cả hai số đều chia hết cho 2 nên tổng cũng chia hết cho 2.",
+      "points": 1,
+      "source_reference": "",
+      "tags": []
+    },
+    {
+      "question_id": "q4",
+      "type": "numeric",
+      "topic": "Phép tính",
+      "difficulty": "easy",
+      "question": "Thương của 9 và 4 bằng bao nhiêu?",
+      "options": [],
+      "correct_answers": [
+        2.25
+      ],
+      "tolerance": 0,
+      "unit": "",
+      "explanation": "Ta có $9 \\div 4 = 2.25$.",
+      "points": 1,
+      "source_reference": "",
+      "tags": []
+    }
+  ]
+}
